@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f9e9ee">
+    <meta name="description" content="A home for Cathy’s ideas, experiments, and projects in progress.">
+    <title>Cathy Ngo — Projects in the making</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Main sidebar">
+        <a class="brand" href="#home" aria-label="Cathy Ngo home">
+          <span class="brand-mark" aria-hidden="true">c.</span>
+          <span class="brand-name">Cathy Ngo</span>
+        </a>
+
+        <p class="nav-heading">MENU</p>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#home" aria-current="page">
+            <span class="nav-icon" aria-hidden="true">⌂</span>
+            <span class="nav-label">Home</span>
+          </a>
+          <a class="nav-link" href="#projects">
+            <span class="nav-icon" aria-hidden="true">✳</span>
+            <span class="nav-label">Projects</span>
+          </a>
+          <a class="nav-link" href="#about">
+            <span class="nav-icon" aria-hidden="true">◌</span>
+            <span class="nav-label">About</span>
+          </a>
+          <a class="nav-link" href="#contact">
+            <span class="nav-icon" aria-hidden="true">↗</span>
+            <span class="nav-label">Say hello</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-note">
+          <span class="note-spark" aria-hidden="true">✳</span>
+          <p>Good things take<br>their own time.</p>
+        </div>
+
+        <button class="sidebar-collapse" id="sidebar-collapse" type="button" aria-label="Collapse navigation" aria-expanded="true">
+          <span aria-hidden="true">‹</span>
+          <span class="nav-label">Collapse menu</span>
+        </button>
+      </aside>
+
+      <div class="mobile-scrim" id="mobile-scrim" aria-hidden="true"></div>
+
+      <main class="main-content" id="home">
+        <header class="topbar">
+          <button class="menu-toggle icon-button" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+            <span aria-hidden="true">☰</span>
+          </button>
+          <div class="breadcrumb"><span>MY SPACE</span><span class="breadcrumb-slash">/</span><span>THE BEGINNING</span></div>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <span class="theme-icon" aria-hidden="true">☾</span>
+            <span class="theme-label">Dark mode</span>
+          </button>
+        </header>
+
+        <div class="page-wrap">
+          <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+              <p class="eyebrow"><span class="status-dot"></span> A LITTLE SPACE ON THE INTERNET</p>
+              <h1 id="hero-title">Ideas are<br>taking <span>shape.</span></h1>
+              <p class="hero-description">A collection of things I’m dreaming up, figuring out, and bringing to life. The projects are on their way — thanks for being here early.</p>
+              <a class="text-link" href="#projects">Take a peek <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-art" aria-label="Illustration of a growing plant beside a notebook" role="img">
+              <div class="sun-disc"></div>
+              <div class="art-caption">NOTES FROM<br>THE MAKING</div>
+              <div class="plant plant-one"><i></i><i></i><i></i><i></i><b></b></div>
+              <div class="plant plant-two"><i></i><i></i><i></i><b></b></div>
+              <div class="notebook">
+                <span class="notebook-label">IDEA<br>NO. 01</span>
+                <span class="notebook-line"></span>
+                <span class="notebook-line short"></span>
+                <span class="notebook-scribble">✳</span>
+              </div>
+              <span class="art-star star-one" aria-hidden="true">✳</span>
+              <span class="art-star star-two" aria-hidden="true">·</span>
+            </div>
+          </section>
+
+          <section class="projects-section" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">A WORK IN PROGRESS</p>
+                <h2 id="projects-title">Projects, <em>soon.</em></h2>
+              </div>
+              <span class="project-count">01 — 03</span>
+            </div>
+            <div class="project-grid">
+              <article class="project-card card-peach">
+                <div class="card-topline"><span>01 / IN THE WORKS</span><span aria-hidden="true">↗</span></div>
+                <div class="card-illustration illustration-01" aria-hidden="true"><span class="shape-orbit"></span><span class="shape-core">01</span><span class="shape-star">✳</span></div>
+                <h3>A new idea</h3>
+                <p>Something useful, thoughtful, and a little bit unexpected.</p>
+                <span class="card-tag">MORE SOON</span>
+              </article>
+              <article class="project-card card-lilac">
+                <div class="card-topline"><span>02 / TAKING SHAPE</span><span aria-hidden="true">↗</span></div>
+                <div class="card-illustration illustration-02" aria-hidden="true"><span class="shape-window"><i></i><i></i><i></i></span><span class="shape-flower">✿</span></div>
+                <h3>Little experiments</h3>
+                <p>Small creative explorations that might grow into something.</p>
+                <span class="card-tag">IN PROGRESS</span>
+              </article>
+              <article class="project-card card-sage">
+                <div class="card-topline"><span>03 / ON THE HORIZON</span><span aria-hidden="true">↗</span></div>
+                <div class="card-illustration illustration-03" aria-hidden="true"><span class="shape-sun"></span><span class="shape-hill hill-back"></span><span class="shape-hill hill-front"></span><span class="shape-path"></span></div>
+                <h3>What comes next</h3>
+                <p>There’s always another idea around the corner.</p>
+                <span class="card-tag">STAY TUNED</span>
+              </article>
+            </div>
+          </section>
+
+          <section class="about-strip" id="about" aria-labelledby="about-title">
+            <span class="about-flower" aria-hidden="true">✿</span>
+            <div>
+              <p class="eyebrow">A NOTE FROM CATHY</p>
+              <h2 id="about-title">Curious by nature.<br>Making things as I go.</h2>
+            </div>
+            <p class="about-copy">This is my little corner to share what I’m working on. It’s still growing, so check back soon for new projects, process notes, and the occasional happy accident.</p>
+          </section>
+
+          <footer class="footer" id="contact">
+            <span>Made with care, and a little curiosity.</span>
+            <a href="mailto:hello@cathyyngo.com">Say hello <span aria-hidden="true">↗</span></a>
+            <span class="footer-year">© CATHY NGO</span>
+          </footer>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
